@@ -1,0 +1,583 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17 15:18 GMT",
+  "edition": "morning",
+  "markets": [
+    {
+      "label": "KOSPI",
+      "ticker": "^KS11",
+      "last": 5039.69,
+      "prev": 5010.04,
+      "change": 29.65,
+      "pct": 0.59,
+      "mtd": -3.48,
+      "ytd": 19.59,
+      "as_of": "2026-12-16",
+      "intraday": false,
+      "up": true,
+      "spark": [
+        5351.0898,
+        5064.3198,
+        5131.2402,
+        5010.04,
+        5039.6899
+      ]
+    },
+    {
+      "label": "KOSDAQ",
+      "ticker": "^KQ11",
+      "last": 732.52,
+      "prev": 740.52,
+      "change": -8.0,
+      "pct": -1.08,
+      "mtd": -0.55,
+      "ytd": -20.85,
+      "as_of": "2026-12-16",
+      "intraday": false,
+      "up": false,
+      "spark": [
+        733.78,
+        707.88,
+        734.17,
+        740.52,
+        732.52
+      ]
+    },
+    {
+      "label": "FTSE 100",
+      "ticker": "^FTSE",
+      "last": 10571.1,
+      "prev": 10496.6,
+      "change": 74.5,
+      "pct": 0.71,
+      "mtd": -1.16,
+      "ytd": 6.44,
+      "as_of": "2026-12-17",
+      "intraday": true,
+      "up": true,
+      "spark": [
+        10790.9004,
+        10757.7002,
+        10604.9004,
+        10496.5996,
+        10571.0996
+      ]
+    },
+    {
+      "label": "S&P 500",
+      "ticker": "^GSPC",
+      "last": 7130.0,
+      "prev": 6974.08,
+      "change": 155.92,
+      "pct": 2.24,
+      "mtd": -2.92,
+      "ytd": 4.16,
+      "as_of": "2026-12-17",
+      "intraday": true,
+      "up": true,
+      "spark": [
+        7066.1699,
+        6984.5801,
+        6893.46,
+        6974.0801,
+        7130.0
+      ]
+    },
+    {
+      "label": "Nasdaq",
+      "ticker": "^IXIC",
+      "last": 24138.78,
+      "prev": 23448.5,
+      "change": 690.28,
+      "pct": 2.94,
+      "mtd": -1.39,
+      "ytd": 3.86,
+      "as_of": "2026-12-17",
+      "intraday": true,
+      "up": true,
+      "spark": [
+        23587.9609,
+        23308.75,
+        23106.4297,
+        23448.5,
+        24138.7832
+      ]
+    },
+    {
+      "label": "Dow Jones",
+      "ticker": "^DJI",
+      "last": 48535.57,
+      "prev": 47916.42,
+      "change": 619.15,
+      "pct": 1.29,
+      "mtd": -4.5,
+      "ytd": 0.98,
+      "as_of": "2026-12-17",
+      "intraday": true,
+      "up": true,
+      "spark": [
+        48993.8789,
+        48499.5508,
+        47713.5117,
+        47916.4219,
+        48535.5703
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "label": "VIX",
+      "ticker": "^VIX",
+      "last": 21.39,
+      "prev": 23.77,
+      "change": -2.38,
+      "pct": -10.01,
+      "mtd": -2.6,
+      "ytd": 43.08,
+      "as_of": "2026-12-17",
+      "intraday": true,
+      "up": false,
+      "spark": [
+        23.25,
+        24.61,
+        25.4,
+        23.77,
+        21.39
+      ]
+    },
+    {
+      "label": "S&P futures (ES)",
+      "ticker": "ES=F",
+      "last": 7193.75,
+      "prev": 6972.25,
+      "change": 221.5,
+      "pct": 3.18,
+      "mtd": -2.14,
+      "ytd": 4.37,
+      "as_of": "2026-12-17",
+      "intraday": true,
+      "up": true,
+      "spark": [
+        7068.75,
+        6991.75,
+        6899.0,
+        6972.25,
+        7193.75
+      ]
+    },
+    {
+      "label": "Nasdaq futures (NQ)",
+      "ticker": "NQ=F",
+      "last": 27355.25,
+      "prev": 26249.0,
+      "change": 1106.25,
+      "pct": 4.21,
+      "mtd": 0.94,
+      "ytd": 7.46,
+      "as_of": "2026-12-17",
+      "intraday": true,
+      "up": true,
+      "spark": [
+        26322.5,
+        25987.25,
+        25748.5,
+        26249.0,
+        27355.25
+      ]
+    },
+    {
+      "label": "Dow futures (YM)",
+      "ticker": "YM=F",
+      "last": 48920.0,
+      "prev": 47936.0,
+      "change": 984.0,
+      "pct": 2.05,
+      "mtd": -3.8,
+      "ytd": 1.21,
+      "as_of": "2026-12-17",
+      "intraday": true,
+      "up": true,
+      "spark": [
+        49032.0,
+        48558.0,
+        47757.0,
+        47936.0,
+        48920.0
+      ]
+    },
+    {
+      "label": "Gold (GC)",
+      "ticker": "GC=F",
+      "last": 3682.5,
+      "prev": 3638.8,
+      "change": 43.7,
+      "pct": 1.2,
+      "mtd": 0.46,
+      "ytd": -15.17,
+      "as_of": "2026-12-17",
+      "intraday": true,
+      "up": true,
+      "spark": [
+        3743.7,
+        3689.6001,
+        3738.1001,
+        3638.8,
+        3682.5
+      ]
+    },
+    {
+      "label": "Silver (SI)",
+      "ticker": "SI=F",
+      "last": 43.41,
+      "prev": 41.38,
+      "change": 2.03,
+      "pct": 4.9,
+      "mtd": 1.15,
+      "ytd": -38.1,
+      "as_of": "2026-12-17",
+      "intraday": true,
+      "up": true,
+      "spark": [
+        43.292,
+        41.73,
+        42.938,
+        41.381,
+        43.41
+      ]
+    },
+    {
+      "label": "EEM",
+      "ticker": "EEM",
+      "last": 57.02,
+      "prev": 55.85,
+      "change": 1.17,
+      "pct": 2.09,
+      "mtd": -3.24,
+      "ytd": 6.24,
+      "as_of": "2026-12-17",
+      "intraday": true,
+      "up": true,
+      "spark": [
+        56.5064,
+        55.678,
+        54.79,
+        55.85,
+        57.02
+      ]
+    },
+    {
+      "label": "US 10Y yield",
+      "ticker": "^TNX",
+      "last": 4.98,
+      "prev": 4.89,
+      "change": 0.08,
+      "pct": 1.72,
+      "mtd": 1.14,
+      "ytd": 19.6,
+      "as_of": "2026-12-17",
+      "intraday": true,
+      "up": true,
+      "spark": [
+        4.883,
+        4.859,
+        4.839,
+        4.895,
+        4.979
+      ]
+    },
+    {
+      "label": "USD/KRW",
+      "ticker": "USDKRW=X",
+      "last": 1345.52,
+      "prev": 1340.89,
+      "change": 4.63,
+      "pct": 0.35,
+      "mtd": 1.06,
+      "ytd": -6.43,
+      "as_of": "2026-12-17",
+      "intraday": true,
+      "up": true,
+      "spark": [
+        1325.91,
+        1323.3199,
+        1323.24,
+        1340.89,
+        1345.52
+      ]
+    },
+    {
+      "label": "EUR/KRW",
+      "ticker": "EURKRW=X",
+      "last": 1439.5,
+      "prev": 1442.48,
+      "change": -2.98,
+      "pct": -0.21,
+      "mtd": 1.79,
+      "ytd": -14.77,
+      "as_of": "2026-12-17",
+      "intraday": true,
+      "up": false,
+      "spark": [
+        1428.4399,
+        1382.29,
+        1421.96,
+        1442.48,
+        1439.5
+      ]
+    },
+    {
+      "label": "EUR/USD",
+      "ticker": "EURUSD=X",
+      "last": 1.07,
+      "prev": 1.08,
+      "change": -0.01,
+      "pct": -0.5,
+      "mtd": -2.08,
+      "ytd": -8.87,
+      "as_of": "2026-12-17",
+      "intraday": true,
+      "up": false,
+      "spark": [
+        1.0762,
+        1.0785,
+        1.0743,
+        1.076,
+        1.0705
+      ]
+    },
+    {
+      "label": "USD/EUR",
+      "ticker": "USDEUR=X",
+      "last": 0.93,
+      "prev": 0.93,
+      "change": 0.0,
+      "pct": 0.51,
+      "mtd": 2.13,
+      "ytd": 9.73,
+      "as_of": "2026-12-17",
+      "intraday": true,
+      "up": true,
+      "spark": [
+        0.9292,
+        0.9272,
+        0.9308,
+        0.9294,
+        0.9341
+      ]
+    }
+  ],
+  "stocks": [
+    {
+      "label": "WDAY",
+      "ticker": "WDAY",
+      "last": 159.18,
+      "prev": 160.31,
+      "change": -1.13,
+      "pct": -0.7,
+      "mtd": -10.37,
+      "ytd": -25.89,
+      "as_of": "2026-12-17",
+      "intraday": true,
+      "up": false,
+      "spark": [
+        163.99,
+        163.14,
+        161.22,
+        160.31,
+        159.18
+      ]
+    },
+    {
+      "label": "NVDA",
+      "ticker": "NVDA",
+      "last": 133.2,
+      "prev": 123.28,
+      "change": 9.92,
+      "pct": 8.05,
+      "mtd": -12.54,
+      "ytd": -28.3,
+      "as_of": "2026-12-17",
+      "intraday": true,
+      "up": true,
+      "spark": [
+        127.53,
+        123.62,
+        119.22,
+        123.28,
+        133.2003
+      ]
+    },
+    {
+      "label": "PLTR",
+      "ticker": "PLTR",
+      "last": 190.4,
+      "prev": 182.96,
+      "change": 7.44,
+      "pct": 4.07,
+      "mtd": 13.07,
+      "ytd": 7.12,
+      "as_of": "2026-12-17",
+      "intraday": true,
+      "up": true,
+      "spark": [
+        179.83,
+        175.89,
+        177.96,
+        182.96,
+        190.4
+      ]
+    },
+    {
+      "label": "AAPL",
+      "ticker": "AAPL",
+      "last": 326.55,
+      "prev": 326.57,
+      "change": -0.02,
+      "pct": -0.01,
+      "mtd": -7.75,
+      "ytd": 20.54,
+      "as_of": "2026-12-17",
+      "intraday": true,
+      "up": false,
+      "spark": [
+        338.65,
+        332.67,
+        327.68,
+        326.57,
+        326.55
+      ]
+    },
+    {
+      "label": "NFLX",
+      "ticker": "NFLX",
+      "last": 59.61,
+      "prev": 59.6,
+      "change": 0.01,
+      "pct": 0.02,
+      "mtd": -3.2,
+      "ytd": -36.42,
+      "as_of": "2026-12-17",
+      "intraday": true,
+      "up": true,
+      "spark": [
+        61.89,
+        59.41,
+        58.57,
+        59.6,
+        59.6099
+      ]
+    },
+    {
+      "label": "MSFT",
+      "ticker": "MSFT",
+      "last": 435.45,
+      "prev": 422.29,
+      "change": 13.15,
+      "pct": 3.12,
+      "mtd": -10.62,
+      "ytd": -9.22,
+      "as_of": "2026-12-17",
+      "intraday": true,
+      "up": true,
+      "spark": [
+        439.91,
+        428.19,
+        422.28,
+        422.29,
+        435.445
+      ]
+    },
+    {
+      "label": "SCHD",
+      "ticker": "SCHD",
+      "last": 33.49,
+      "prev": 33.17,
+      "change": 0.32,
+      "pct": 0.95,
+      "mtd": -4.77,
+      "ytd": 26.07,
+      "as_of": "2026-12-17",
+      "intraday": true,
+      "up": true,
+      "spark": [
+        34.02,
+        33.63,
+        33.04,
+        33.17,
+        33.485
+      ]
+    },
+    {
+      "label": "Samsung (005930)",
+      "ticker": "005930.KS",
+      "last": 174000.0,
+      "prev": 171700.0,
+      "change": 2300.0,
+      "pct": 1.34,
+      "mtd": -9.23,
+      "ytd": 48.11,
+      "as_of": "2026-12-16",
+      "intraday": false,
+      "up": true,
+      "spark": [
+        186900.0,
+        175900.0,
+        175500.0,
+        171700.0,
+        174000.0
+      ]
+    },
+    {
+      "label": "SK Hynix (000660)",
+      "ticker": "000660.KS",
+      "last": 1176000.0,
+      "prev": 1155000.0,
+      "change": 21000.0,
+      "pct": 1.82,
+      "mtd": -4.93,
+      "ytd": 84.55,
+      "as_of": "2026-12-16",
+      "intraday": false,
+      "up": true,
+      "spark": [
+        1268000.0,
+        1165000.0,
+        1191000.0,
+        1155000.0,
+        1176000.0
+      ]
+    }
+  ],
+  "news": [
+    {
+      "source": "연합뉴스 경제",
+      "title": "HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모",
+      "link": "https://www.yna.co.kr/view/AKR20261217186300017",
+      "published": "Thu, 17 Dec 2026 20:53:59 +0900"
+    },
+    {
+      "source": "연합뉴스 경제",
+      "title": "뉴라이즌, UNIST에 청년 창업 발전 기금 5천만원 기탁",
+      "link": "https://www.yna.co.kr/view/AKR20261217180900057",
+      "published": "Thu, 17 Dec 2026 19:10:47 +0900"
+    },
+    {
+      "source": "연합뉴스 경제",
+      "title": "금융위, 은행권 해킹 비상에 5대 지주·은행 소집한다",
+      "link": "https://www.yna.co.kr/view/AKR20261217176100002",
+      "published": "Thu, 17 Dec 2026 18:31:58 +0900"
+    },
+    {
+      "source": "연합뉴스 경제",
+      "title": "[경제스냅] 우리금융, 보호아동 6천500명에 꿈 응원상자 전달",
+      "link": "https://www.yna.co.kr/view/AKR20261217175400002",
+      "published": "Thu, 17 Dec 2026 18:07:20 +0900"
+    },
+    {
+      "source": "연합뉴스 경제",
+      "title": "한화에어로, 공정거래 자율준수 우수 등급 연속 획득",
+      "link": "https://www.yna.co.kr/view/AKR20261217173400003",
+      "published": "Thu, 17 Dec 2026 18:03:44 +0900"
+    }
+  ]
+}
